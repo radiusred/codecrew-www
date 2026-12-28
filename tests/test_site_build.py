@@ -1489,9 +1489,10 @@ def test_the_post_still_shows_its_date_once_in_the_meta_block(post: Post):
     assert post.date.strftime("%B") in meta and str(post.date.year) in meta
 
 
-# Every blog URL as built on 2026-10-24, before www#83 put the post titles into sentence
-# case. Posts 1 to 6 of the ops social series link these, so they never move: a post's
-# slug is its file name, not its title.
+# Every blog URL the site has published. Those up to 2026-10-24 are as built before
+# www#83 put the post titles into sentence case; posts 1 to 6 of the ops social series
+# link them. A URL never moves: a post's slug is its file name, not its title. A new
+# post adds its URL here.
 BLOG_URLS = (
     "blog/",
     "blog/archive/",
@@ -1499,6 +1500,7 @@ BLOG_URLS = (
     "blog/posts/2026-09-19-the-coordinator-is-a-commodity-now/",
     "blog/posts/2026-09-26-protocol-2-1-scales-down/",
     "blog/posts/2026-10-24-the-wrong-agents-merged-our-homepage/",
+    "blog/posts/2026-12-28-codecrew-2-2-by-example/",
 )
 # Words that keep their capitals mid-title: names, and the first word after a full stop.
 PROPER_NOUNS = {"CodeCrew", "GitHub", "App", "Spec", "Kit", "OpenSpec", "BMAD", "GSD", "CLI", "Protocol"}

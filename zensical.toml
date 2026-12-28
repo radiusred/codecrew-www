@@ -38,6 +38,7 @@ nav = [
     { "The coordinator is a commodity now. The record is not." = "blog/posts/2026-09-19-the-coordinator-is-a-commodity-now.md" },
     { "Protocol 2.1: CodeCrew learns to scale down" = "blog/posts/2026-09-26-protocol-2-1-scales-down.md" },
     { "The wrong agents merged our homepage in two minutes" = "blog/posts/2026-10-24-the-wrong-agents-merged-our-homepage.md" },
+    { "CodeCrew 2.2, shown by example" = "blog/posts/2026-12-28-codecrew-2-2-by-example.md" },
     # END_BLOG_POSTS
     { "All posts..." = "blog/archive.md" },
   ] },
