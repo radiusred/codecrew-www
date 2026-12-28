@@ -5,10 +5,17 @@
   <link href="https://codecrew.works/blog/atom.xml" rel="self" />
   <link href="https://codecrew.works/blog/" rel="alternate" />
   <id>https://codecrew.works/blog/</id>
-  <updated>2026-10-24T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author>
     <name>Radius Red Ltd.</name>
   </author>
+  <entry>
+    <title>CodeCrew 2.2, shown by example</title>
+    <link href="https://codecrew.works/blog/posts/2026-12-28-codecrew-2-2-by-example/" rel="alternate" />
+    <id>https://codecrew.works/blog/posts/2026-12-28-codecrew-2-2-by-example/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>What gh-codecrew v2.2.0 adds, shown as commands and their output, with what to check before you upgrade.</summary>
+  </entry>
   <entry>
     <title>The wrong agents merged our homepage in two minutes</title>
     <link href="https://codecrew.works/blog/posts/2026-10-24-the-wrong-agents-merged-our-homepage/" rel="alternate" />

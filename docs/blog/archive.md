@@ -7,6 +7,10 @@ description: A complete index of every post on the CodeCrew blog.
 
 ## 2026
 
+### December
+
+- **2026-12-28** — [CodeCrew 2.2, shown by example](posts/2026-12-28-codecrew-2-2-by-example.md)
+
 ### October
 
 - **2026-10-24** — [The wrong agents merged our homepage in two minutes](posts/2026-10-24-the-wrong-agents-merged-our-homepage.md)
